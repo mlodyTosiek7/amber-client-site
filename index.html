@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amber Client: launcher do Minecrafta</title>
+  <meta name="description" content="Amber Client to darmowy launcher do Minecrafta na Windows: import z innych launcherów, mody z Modrinth, własne peleryny i szklane menu w grze.">
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav glass">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="28" height="28"><span>Amber Client</span></a>
+    <nav class="links" aria-label="Sekcje">
+      <a href="#funkcje">Funkcje</a>
+      <a href="#w-grze">W grze</a>
+      <a href="#instalacja">Instalacja</a>
+      <a href="#zasady">Zasady</a>
+    </nav>
+    <a class="pill glass small" data-download href="#instalacja">Pobierz</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span>Wersja 1.0.0 dla Windows</p>
+        <h1>Minecraft, mody i peleryny w&nbsp;jednym launcherze</h1>
+        <p class="lead">Amber Client przenosi Twoje wersje z innych launcherów, instaluje mody z Modrinth i zakłada szklane menu w grze. Zawsze za darmo.</p>
+        <div class="actions">
+          <a class="pill amber" data-download href="#instalacja">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+            Pobierz dla Windows
+          </a>
+          <a class="pill glass" href="#funkcje">Zobacz funkcje</a>
+        </div>
+        <p class="meta">Windows 10 i 11 &middot; instalator 108 MB &middot; dc: @misiok22</p>
+      </div>
+      <figure class="shot">
+        <img src="img/launcher.png" alt="Ekran startowy Amber Client z listą wersji Minecrafta" width="1240" height="780">
+      </figure>
+    </section>
+
+    <section class="section" id="funkcje">
+      <div class="head">
+        <h2>Wszystko, czego potrzebujesz przed kliknięciem Graj</h2>
+        <p>Bez szukania plików po forach i bez ręcznego kopiowania folderów.</p>
+      </div>
+      <div class="grid">
+        <article class="card wide">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 15v4h16v-4M12 4v11m0 0-4-4m4 4 4-4"/></svg></div>
+          <h3>Import z innych launcherów</h3>
+          <p>Jednym kliknięciem przenosisz instancje z Modrinth App, oficjalnego launchera, CurseForge, Prism, MultiMC, ATLauncher, GDLauncher i plików .mrpack.</p>
+          <ul class="tags"><li>Modrinth App</li><li>CurseForge</li><li>Prism</li><li>MultiMC</li><li>.mrpack</li></ul>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></div>
+          <h3>Od 1.8.9 do najnowszych</h3>
+          <p>Vanilla, Fabric, Quilt, Forge i NeoForge. Na 1.8.9 działa Legacy Fabric.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 0v18M4 7.5l8 4.5 8-4.5"/></svg></div>
+          <h3>Mody z Modrinth</h3>
+          <p>Mody, paczki, tekstury i shadery razem z wymaganymi modami i aktualizacjami.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M7 4h10l-1 16-4-3-4 3L7 4Z"/></svg></div>
+          <h3>Własne peleryny</h3>
+          <p>Wgraj teksturę 64x32 albo dowolny obrazek. Pelerynę widzisz Ty, w każdej wersji gry.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M6.3 6.3l2.1 2.1m7.2 7.2 2.1 2.1m0-11.4-2.1 2.1m-7.2 7.2-2.1 2.1"/></svg></div>
+          <h3>Gotowe do gry</h3>
+          <p>Java pobiera się sama, logujesz się kontem Microsoft i grasz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="w-grze">
+      <div class="head">
+        <h2>Szklane menu także w grze</h2>
+        <p>Na Fabric i Quilt 1.21.4 Amber Client zmienia menu główne, pauzę, ustawienia, listę światów i serwerów. Dopasowuje się do Sodium, Iris, Mod Menu i Cloth Config, więc ekrany modów wyglądają tak samo.</p>
+        <ul class="checks">
+          <li>Gładkie, zaokrąglone przyciski i suwaki</li>
+          <li>Rozmyte tło pod panelem pauzy</li>
+          <li>Wyłączysz je jednym przełącznikiem w ustawieniach</li>
+        </ul>
+      </div>
+      <figure class="frame">
+        <img src="img/pause.jpg" alt="Szklane menu pauzy w Minecraft 1.21.4" width="1280" height="720" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="section" id="instalacja">
+      <div class="head">
+        <h2>Instalacja w minutę</h2>
+      </div>
+      <ol class="steps">
+        <li class="card"><span class="num">1</span><h3>Pobierz instalator</h3><p>Plik AmberClient-Setup.exe ma 108 MB.</p></li>
+        <li class="card"><span class="num">2</span><h3>Uruchom go</h3><p>Instaluje się sam, bez pytań o folder i bez praw administratora.</p></li>
+        <li class="card"><span class="num">3</span><h3>Zaloguj się i graj</h3><p>Zaimportuj swoje wersje albo dodaj nową w Bibliotece.</p></li>
+      </ol>
+      <div class="note card">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5m0 3.5v.01M10.3 3.9 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        <p>Windows może pokazać okno SmartScreen, bo instalator nie ma jeszcze podpisu cyfrowego. Kliknij <b>Więcej informacji</b>, a potem <b>Uruchom mimo to</b>.</p>
+      </div>
+      <div class="cta">
+        <a class="pill amber" data-download href="#instalacja">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+          Pobierz Amber Client
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="zasady">
+      <div class="rules card">
+        <h2>Zasady korzystania</h2>
+        <p>Możesz pobrać Amber Client i używać go na swoim komputerze.</p>
+        <p class="stop"><b>Przerabianie launchera jest niedozwolone bez zgody właściciela.</b> Dotyczy to też kopiowania, rozpowszechniania, sprzedawania i wydawania zmienionych wersji pod nazwą Amber Client.</p>
+        <p>Pytania i prośby o zgodę: Discord <b>@misiok22</b>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>&copy; 2026 misiok22. Wszelkie prawa zastrzeżone.</span>
+    <span>Projekt nieoficjalny, niezwiązany z Mojang Studios ani Microsoft.</span>
+  </footer>
+
+  <script src="art.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>
