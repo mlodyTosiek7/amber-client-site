@@ -212,7 +212,7 @@ const art = (() => {
   const load = src => new Promise((done, fail) => {
     const image = new Image()
     image.onload = () => done(image)
-    image.onerror = () => fail(new Error('Nie udało się wczytać obrazu'))
+    image.onerror = () => fail(new Error('Nie udalo sie wczytac obrazu'))
     image.src = src
   })
 
